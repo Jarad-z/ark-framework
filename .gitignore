@@ -1,0 +1,5 @@
+packages/cli-xhs/sessions/*.json
+packages/cli-x/sessions/*.json
+dist/
+node_modules/
+packages/cli-avatar/.env
